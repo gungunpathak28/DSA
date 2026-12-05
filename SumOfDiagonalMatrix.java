@@ -23,5 +23,4 @@ public class SumOfDiagonalMatrix {
 		System.out.print("\n Sum of Diagonals is : "+sum);
 
 	}
-
 }
